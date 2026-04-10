@@ -1,0 +1,4 @@
+2026-04-08T12:18:44Z INFO checkout coupon request start order_id=TEMP-9911 code=SPRING12
+2026-04-08T12:18:44Z WARN promotions coupon validation failed code=SPRING12 reason=campaign_not_active
+2026-04-08T12:18:44Z ERROR checkout coupon apply failed http_status=422 team=Promotions Ops
+2026-04-08T12:18:44Z INFO response sent message="Coupon could not be applied"

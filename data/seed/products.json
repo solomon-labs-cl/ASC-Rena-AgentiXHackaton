@@ -1,0 +1,23 @@
+[
+  {
+    "sku": "LUMA-PULSE-PRO",
+    "name": "Pulse Pro Headphones",
+    "category": "Audio",
+    "price": 249,
+    "stock": 12
+  },
+  {
+    "sku": "LUMA-NOVA-27",
+    "name": "Nova 27 Monitor",
+    "category": "Monitors",
+    "price": 399,
+    "stock": 8
+  },
+  {
+    "sku": "LUMA-FLUX-AIR",
+    "name": "Flux Air Keyboard",
+    "category": "Peripherals",
+    "price": 149,
+    "stock": 15
+  }
+]

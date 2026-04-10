@@ -1,0 +1,25 @@
+rules:
+  - id: severity-checkout-hard-fail
+    enabled: true
+    priority: 100
+    kind: severity_override
+    when:
+      domain: Checkout
+      indicators_any:
+        - "500"
+        - "payment failed"
+        - "order not completed"
+    then:
+      severity: High
+      owner_team: Checkout Ops
+
+  - id: ask-for-more-context-empty-report
+    enabled: true
+    priority: 10
+    kind: request_more_context
+    when:
+      min_description_length_lt: 20
+      missing_evidence: true
+    then:
+      ask_for_more_context: true
+

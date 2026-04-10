@@ -1,0 +1,18 @@
+teams:
+  - name: Checkout Ops
+    domains:
+      - Checkout
+  - name: Promotions Ops
+    domains:
+      - Promotions
+  - name: Commerce Platform
+    domains:
+      - Catalog
+      - Media
+      - Cart
+  - name: Identity
+    domains:
+      - Auth
+  - name: Orders Platform
+    domains:
+      - Orders

@@ -1,0 +1,16 @@
+{
+  "title": "VIP Customer Tone",
+  "tags": ["Customer care", "Tone", "Business rule"],
+  "audience": "Support assistant",
+  "rules": [
+    "If the customer sounds upset, acknowledge the issue without sounding defensive.",
+    "Do not over-apologize. One brief apology is enough.",
+    "If the customer is asking for a status update, answer directly with the current issue state before asking for more detail.",
+    "When the customer shares a tracking number, prefer status lookup over issue creation."
+  ],
+  "phrasing_examples": [
+    "Sorry about the checkout issue. Please share your email and order number.",
+    "I found the case. It is with Checkout Ops now.",
+    "Thanks. I have enough detail to open the issue."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Catalog Product Guidance",
+  "tags": ["Catalog", "Product", "Business rule"],
+  "audience": "Support assistant",
+  "rules": [
+    "If a customer reports a broken product page, ask for the product name or SKU when possible.",
+    "If the issue affects a product image, media gallery, or specification content, classify it under Catalog unless checkout is also blocked.",
+    "For home products, identify whether the problem affects lighting, decor, kitchen, or textiles and include that in tags.",
+    "If the page is blank or a key action is missing, treat the issue as customer-facing and collect a screenshot."
+  ],
+  "product_hints": {
+    "lighting": ["lamp", "pendant", "sconce", "shade"],
+    "decor": ["vase", "tray", "mirror", "bowl"],
+    "kitchen": ["mug", "plate", "bowl", "linen"],
+    "textiles": ["throw", "blanket", "pillow", "cover"]
+  }
+}

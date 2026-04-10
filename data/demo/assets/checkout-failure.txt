@@ -1,0 +1,9 @@
+Luma Home
+Checkout
+
+Payment could not be completed
+Try again or use a different card.
+
+Reference: CHK-500-14
+Card charged: no
+Cart preserved: yes

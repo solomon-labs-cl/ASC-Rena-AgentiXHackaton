@@ -1,0 +1,4 @@
+2026-04-08T12:20:07Z INFO checkout payment captured order_ref=PAY-1882 cart_id=CART-2201
+2026-04-08T12:20:08Z ERROR orders create duplicate order_id=LUMA-10944 existing_order_id=LUMA-10943
+2026-04-08T12:20:08Z WARN orders idempotency key missing for checkout session=SES-4471
+2026-04-08T12:20:08Z INFO routed to Orders Platform for manual review

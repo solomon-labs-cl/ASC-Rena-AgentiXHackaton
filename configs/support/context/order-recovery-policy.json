@@ -1,0 +1,16 @@
+{
+  "title": "Order Recovery Policy",
+  "tags": ["Orders", "Customer care", "Business rule"],
+  "audience": "Support assistant",
+  "rules": [
+    "When a customer reports a missing, duplicate, or incorrect order confirmation, ask for the email and order number first.",
+    "If the customer says payment succeeded but the order is missing, acknowledge the concern and route the case to Orders.",
+    "If the customer reports a duplicate order, ask whether both confirmation emails were received.",
+    "Keep the summary specific to the order problem and avoid generic wording."
+  ],
+  "preferred_reply_style": [
+    "Acknowledge the frustration briefly.",
+    "Confirm the operations team will review the case.",
+    "Avoid long explanations."
+  ]
+}

@@ -1,0 +1,7 @@
+Luma Home
+Account sign in
+
+We could not verify your session
+Sign in again to continue.
+
+Error code: AUTH-401-SESSION
